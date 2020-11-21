@@ -1,4 +1,4 @@
-; feel free to ignore. this is just my personal weights file for analysis purposes
+`; feel free to ignore. this is just my personal weights file for analysis purposes
 
 ; Kenn personality for Rodent IV chess engine
 ; Kenn likes closed positions
@@ -67,3 +67,4 @@ setoption name SearchSkill value 10
 setoption name BookFilter value 20
 setoption name GuideBookFile value guide/active.bin
 setoption name MainBookFile value rodent.bin
+`
