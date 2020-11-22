@@ -63,10 +63,11 @@ setoption name NpsLimit value 0
 setoption name EvalBlur value 0
 setoption name Contempt value 0
 setoption name SlowMover value 100
-setoption name Selectivity value 175
+setoption name Selectivity value 125
 setoption name SearchSkill value 10
 setoption name RiskyDepth value 0
 setoption name BookFilter value 20
 setoption name GuideBookFile value guide/active.bin
 setoption name MainBookFile value rodent.bin
+```
 ```
